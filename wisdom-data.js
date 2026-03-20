@@ -1,6 +1,6 @@
 const WISDOM_DATA = [
   {
-    "content": "The best enemy is the one you own by putting skin in his game and letting him know the exact rules that come with it. You keep him alive, with the knowledge that he owes his life to your benevolence. The notion that an enemy you own is better than a dead one was perfected by the order of the Assassins,",
+    "content": "The best enemy is the one you own by putting skin in his game and letting him know the exact rules that come with it. You keep him alive, with the knowledge that he owes his life to your benevolence. The notion that an enemy you own is better than a dead one was perfected by the order of the Assassins",
     "tags": [],
     "topic": "Learning",
     "author": "Nassim Taleb",
@@ -20,7 +20,7 @@ const WISDOM_DATA = [
     ],
     "topic": "Practical Wisdom",
     "author": "Vasili Shynkarenka",
-    "source": "The 13 Immutable Reads on Choosing What to Work on \u2014 Vasili Shynkarenka"
+    "source": "The 13 Immutable Reads on Choosing What to Work on — Vasili Shynkarenka"
   },
   {
     "content": "Don't be the smartest person in the room. Hangout with, and learn from, people smarter than yourself. Even better, find smart people who will disagree with you.",
@@ -44,7 +44,7 @@ const WISDOM_DATA = [
     "source": "The Best Advice I Ever Got"
   },
   {
-    "content": "wisdom tends to increase with age and is most common among those with high levels of openness to experience, the capacity for self-examination and introspection, a motivation for Personal Growth, and the willingness to remain skeptical of one\u2019s self-views, continually questioning assumptions and Beliefs, and exploring and evaluating new information that is relevant to one\u2019s identities.",
+    "content": "wisdom tends to increase with age and is most common among those with high levels of openness to experience, the capacity for self-examination and introspection, a motivation for Personal Growth, and the willingness to remain skeptical of one’s self-views, continually questioning assumptions and Beliefs, and exploring and evaluating new information that is relevant to one’s identities.",
     "tags": [
       "introspection",
       "Personal Growth",
@@ -208,7 +208,7 @@ const WISDOM_DATA = [
     "source": "The Technium: 68 Bits of Unsolicited Advice"
   },
   {
-    "content": "Some types of sophistication won\u2019t make you enjoy the object more, they\u2019ll make you enjoy it less. For example, wine snobs don\u2019t enjoy wine twice as much as you, they\u2019re more keenly aware of how most wine isn\u2019t good enough. Avoid sophistication that diminishes your enjoyment.",
+    "content": "Some types of sophistication won’t make you enjoy the object more, they’ll make you enjoy it less. For example, wine snobs don’t enjoy wine twice as much as you, they’re more keenly aware of how most wine isn’t good enough. Avoid sophistication that diminishes your enjoyment.",
     "tags": [],
     "topic": "Happiness",
     "author": "Ideopunk",
@@ -274,7 +274,7 @@ const WISDOM_DATA = [
     "content": "We don't experience the world fully unless we are willing to give everything away.",
     "tags": [],
     "topic": "Practical Wisdom",
-    "author": "Pema Ch\u00f6dr\u00f6n",
+    "author": "Pema Chödrön",
     "source": "When Things Fall Apart"
   },
   {
@@ -301,7 +301,7 @@ const WISDOM_DATA = [
     "source": "The Bed of Procrustes"
   },
   {
-    "content": "Pay attention to who you have the highest-bandwidth conversations with (i.e., important ideas are exchanged quickly and clearly) Work with those people any way you can. [[Principles]] Sam Altman",
+    "content": "Pay attention to who you have the highest-bandwidth conversations with (i.e., important ideas are exchanged quickly and clearly) Work with those people any way you can. Principles Sam Altman",
     "tags": [
       "My [[Principles",
       "bandwidth",
@@ -324,7 +324,7 @@ const WISDOM_DATA = [
     "source": "103 Bits of Advice I Wish I Had Known"
   },
   {
-    "content": "\u201cWise people have learned to view the positive and negative and synthesize them to create a more human, more integrated sense of self, in all its frailty and vulnerability. . . . They seem able to first embrace and then transcend self-concerns to integrate their capacity for introspection with a deep and abiding concern for human relationships and generative concern for others.\u201d",
+    "content": "Wise people have learned to view the positive and negative and synthesize them to create a more human, more integrated sense of self, in all its frailty and vulnerability. . . . They seem able to first embrace and then transcend self-concerns to integrate their capacity for introspection with a deep and abiding concern for human relationships and generative concern for others.",
     "tags": [
       "vulnerability",
       "introspection",
@@ -342,7 +342,7 @@ const WISDOM_DATA = [
     "source": "The Technium: 68 Bits of Unsolicited Advice"
   },
   {
-    "content": "If the work doesn\u2019t require Creativity, delegate it, automate it, or leave it. Ravikant",
+    "content": "If the work doesn’t require Creativity, delegate it, automate it, or leave it. Ravikant",
     "tags": [
       "Naval Ravikant",
       "Creativity"
@@ -581,7 +581,7 @@ const WISDOM_DATA = [
     "source": "The Bed of Procrustes"
   },
   {
-    "content": "\"Three rules for a career: 1) Don't sell anything you wouldn't buy yourself; 2) Don't work for anyone you don't respect and admire; and 3) Work only with people you enjoy.\"\u2013Charlie Munger",
+    "content": "Three rules for a career: 1) Don't sell anything you wouldn't buy yourself; 2) Don't work for anyone you don't respect and admire; and 3) Work only with people you enjoy.\"–Charlie Munger",
     "tags": [],
     "topic": "Happiness",
     "author": "Charlie Munger",
@@ -604,7 +604,7 @@ const WISDOM_DATA = [
     "source": "103 Bits of Advice I Wish I Had Known"
   },
   {
-    "content": "Bad things happen dramatically (a pandemic). Good things happen gradually (malaria deaths dropping annually) and don\u2019t feel like \u2018news\u2019. Endeavour to keep track of the good things to avoid an inaccurate and dismal view of the world.",
+    "content": "Bad things happen dramatically (a pandemic). Good things happen gradually (malaria deaths dropping annually) and don’t feel like ‘news’. Endeavour to keep track of the good things to avoid an inaccurate and dismal view of the world.",
     "tags": [],
     "topic": "How to Spend a Life",
     "author": "Ideopunk",
@@ -675,7 +675,7 @@ const WISDOM_DATA = [
     "source": "The Bed of Procrustes"
   },
   {
-    "content": "\"Maturity is learning how to start when you feel like procrastinating and learning how to listen when you feel like talking.\"",
+    "content": "Maturity is learning how to start when you feel like procrastinating and learning how to listen when you feel like talking.",
     "tags": [
       "Maturity",
       "Procrastination"
@@ -838,7 +838,7 @@ const WISDOM_DATA = [
     "content": "All anxiety, all dissatisfaction, all the reasons for hoping that our experience could be different are rooted in our fear of death. Fear of death is always in the background.",
     "tags": [],
     "topic": "How to Spend a Life",
-    "author": "Pema Ch\u00f6dr\u00f6n",
+    "author": "Pema Chödrön",
     "source": "When Things Fall Apart"
   },
   {
@@ -884,7 +884,7 @@ const WISDOM_DATA = [
     "tags": [],
     "topic": "Work & Career",
     "author": "Vasili Shynkarenka",
-    "source": "The 13 Immutable Reads on Choosing What to Work on \u2014 Vasili Shynkarenka"
+    "source": "The 13 Immutable Reads on Choosing What to Work on — Vasili Shynkarenka"
   },
   {
     "content": "It's better to read a great book really slowly than to fly through a hundred books quickly.",
@@ -893,10 +893,10 @@ const WISDOM_DATA = [
     ],
     "topic": "Learning",
     "author": "Vasili Shynkarenka",
-    "source": "The 13 Immutable Reads on Choosing What to Work on \u2014 Vasili Shynkarenka"
+    "source": "The 13 Immutable Reads on Choosing What to Work on — Vasili Shynkarenka"
   },
   {
-    "content": "The phrase I probably use the most to myself in my head is just one word: \u201caccept go",
+    "content": "The phrase I probably use the most to myself in my head is just one word: “accept go",
     "tags": [
       "Letting go",
       "happiness",
@@ -912,7 +912,7 @@ const WISDOM_DATA = [
     "tags": [],
     "topic": "Resilience",
     "author": "Vasili Shynkarenka",
-    "source": "The 13 Immutable Reads on Choosing What to Work on \u2014 Vasili Shynkarenka"
+    "source": "The 13 Immutable Reads on Choosing What to Work on — Vasili Shynkarenka"
   },
   {
     "content": "You won't get rich renting out your time, because you can't earn non-linearly.",
@@ -921,10 +921,10 @@ const WISDOM_DATA = [
     ],
     "topic": "Wealth & Value",
     "author": "Vasili Shynkarenka",
-    "source": "The 13 Immutable Reads on Choosing What to Work on \u2014 Vasili Shynkarenka"
+    "source": "The 13 Immutable Reads on Choosing What to Work on — Vasili Shynkarenka"
   },
   {
-    "content": "\"The reasonable man adapts himself to the world. The unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man.\u201d \u201eDer vern\u00fcnftige Mensch passt sich der Welt an. Der unvern\u00fcnftige besteht darauf, die Welt an sich anzupassen. Darum h\u00e4ngt aller Fortschritt vom unvern\u00fcnftigen Menschen ab.\u201c George Bernard Shaw",
+    "content": "The reasonable man adapts himself to the world. The unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man.” „Der vernünftige Mensch passt sich der Welt an. Der unvernünftige besteht darauf, die Welt an sich anzupassen. Darum hängt aller Fortschritt vom unvernünftigen Menschen ab.“ George Bernard Shaw",
     "tags": [
       "George Bernard Shaw",
       "progress"
@@ -934,7 +934,7 @@ const WISDOM_DATA = [
     "source": "November 13th, 2025"
   },
   {
-    "content": "\"There are nearly endless opportunities to improve each day and finding them largely boils down to being curious. People who are better in the end are usually more curious in the beginning.\"",
+    "content": "There are nearly endless opportunities to improve each day and finding them largely boils down to being curious. People who are better in the end are usually more curious in the beginning.",
     "tags": [
       "Curiosity"
     ],
@@ -957,7 +957,7 @@ const WISDOM_DATA = [
     "source": "A Distillation of What @..."
   },
   {
-    "content": "Als RedTeam oder als Rotes Team wird eine unabh\u00e4ngige Gruppe bezeichnet, welche eine Organisation zur Verbesserung der Effektivit\u00e4t bringen soll, indem sie als Gegner auftritt. Ziel ist es dabei immer, Sicherheitsl\u00fccken aufzusp\u00fcren, bevor ein externer Dritter diese ausnutzen kann. Es ist besonders effektiv in Organisationen mit starren Strukturen und eingefahrenen Verfahrensweisen. Die Geheimdienste der Vereinigten Staaten, sowohl milit\u00e4risch als auch zivil, haben rote Teams, die sich in die Position feindlicher Staaten versetzen und entsprechende Szenarien durchspielen und Berichte schreiben. Team's Advocate",
+    "content": "Als RedTeam oder als Rotes Team wird eine unabhängige Gruppe bezeichnet, welche eine Organisation zur Verbesserung der Effektivität bringen soll, indem sie als Gegner auftritt. Ziel ist es dabei immer, Sicherheitslücken aufzuspüren, bevor ein externer Dritter diese ausnutzen kann. Es ist besonders effektiv in Organisationen mit starren Strukturen und eingefahrenen Verfahrensweisen. Die Geheimdienste der Vereinigten Staaten, sowohl militärisch als auch zivil, haben rote Teams, die sich in die Position feindlicher Staaten versetzen und entsprechende Szenarien durchspielen und Berichte schreiben. Team's Advocate",
     "tags": [
       "Red Team",
       "Devil's Advocate",
@@ -997,7 +997,7 @@ const WISDOM_DATA = [
     ],
     "topic": "Learning",
     "author": "Vasili Shynkarenka",
-    "source": "The 13 Immutable Reads on Choosing What to Work on \u2014 Vasili Shynkarenka"
+    "source": "The 13 Immutable Reads on Choosing What to Work on — Vasili Shynkarenka"
   },
   {
     "content": "Saving money and investing money are both good habits. Small amounts of money invested regularly for many decades without deliberation is one path to wealth.",
@@ -1048,7 +1048,7 @@ const WISDOM_DATA = [
     "tags": [],
     "topic": "Self-Knowledge",
     "author": "Tim Urban",
-    "source": "A Story of Stories \u2014 Wait but Why"
+    "source": "A Story of Stories — Wait but Why"
   },
   {
     "content": "That's quite possible. I guess would like to be important. I would like to be significant. I feel small when I hear other people's successes. That makes me sad. The fact that this is so makes me sad. It's a sign of a small character. A large character would be happy for other people's successes. They would have no problem expressing authentic praise and admiration. The small character looks inside when they hear of other people's success. They compare that success to (the lack of) their own. This makes them even smaller. Even smaller than they perceive themselves to be. They don't realizethat they can make themselves bigger by granting other people their successes. So.... Be taller than life by giving authentic praise and admiration to others for their successes! Don't feel small when someone tells you about their success! Realize that by feeling envy you reduce yourself to the size of a mouse!",
@@ -1185,7 +1185,7 @@ const WISDOM_DATA = [
       "happiness"
     ],
     "topic": "How to Spend a Life",
-    "author": "Pema Ch\u00f6dr\u00f6n",
+    "author": "Pema Chödrön",
     "source": "Start Where You Are"
   },
   {
@@ -1287,7 +1287,7 @@ const WISDOM_DATA = [
       "Meditation"
     ],
     "topic": "Relationships",
-    "author": "Pema Ch\u00f6dr\u00f6n",
+    "author": "Pema Chödrön",
     "source": "When Things Fall Apart"
   },
   {
@@ -1364,7 +1364,7 @@ const WISDOM_DATA = [
     "source": "The Technium: 68 Bits of Unsolicited Advice"
   },
   {
-    "content": "\"Build before you have to. - Build Knowledge before you have to. - Build strength before you have to. - Build an emergency fund before you have to. Let internal pressure drive you today, so you can handle external pressure tomorrow.\"",
+    "content": "Build before you have to. - Build Knowledge before you have to. - Build strength before you have to. - Build an emergency fund before you have to. Let internal pressure drive you today, so you can handle external pressure tomorrow.",
     "tags": [
       "Knowledge",
       "strength",
@@ -1402,5 +1402,1427 @@ const WISDOM_DATA = [
     "topic": "Practical Wisdom",
     "author": "Kevin Kelly",
     "source": "The Technium: 68 Bits of Unsolicited Advice"
+  },
+  {
+    "content": "I once asked Bernard Baruch—the man who was the trusted adviser to six Presidents: Wilson, Harding, Coolidge, Hoover, Roosevelt, and Truman—whether he was ever disturbed by the attacks of his enemies. “No man can humiliate me or disturb me,” he replied. “I won’t let him.” No one can humiliate or disturb you and me, either—unless we let him.",
+    "tags": [],
+    "topic": "Relationships",
+    "author": "Bernard Baruch",
+    "source": null
+  },
+  {
+    "content": "Wenn wir keinen Sommer hätten, wäre der Frühling nicht so bezaubernd.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "The goal of teaching should not be to help the students learn how to memorize and spit out information under academic pressure. 🧠 The purpose of teaching is to inspire the desire for learning in them and make them able to think, understand, and question. Feynman",
+    "tags": [
+      "Richard Feynman",
+      "teaching"
+    ],
+    "topic": "Learning",
+    "author": "Richard Feynman",
+    "source": null
+  },
+  {
+    "content": "Wenn es dir nicht gefällt, lass es dir nicht gefallen.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Erika Freeman",
+    "source": null
+  },
+  {
+    "content": "The price of anything is the mount of life you exchange for it.",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": "Henry David Thoreau",
+    "source": null
+  },
+  {
+    "content": "Even the great French philosopher, Montaigne, made that mistake. “My life,” he said, “has been full of terrible misfortunes most of which never happened.” So has mine—so has yours. “Think,” said Dante, “that this day will never dawn again.” Life is slipping away with incredible speed. We are racing through space at the rate of nineteen miles every second. Today is our most precious possession. It is our only sure possession. Diem Moment",
+    "tags": [
+      "Carpe Diem",
+      "Present Moment",
+      "Awareness",
+      "Mindfulness"
+    ],
+    "topic": "How to Spend a Life",
+    "author": "Montaigne",
+    "source": null
+  },
+  {
+    "content": "Your real résumé is just a catalog of all your suffering. If I ask you to describe your real life to yourself, and you look back from your deathbed at the interesting things you’ve done, it’s all going to be around the sacrifices you made, the hard things you did. Ravikant",
+    "tags": [
+      "Naval Ravikant"
+    ],
+    "topic": "How to Spend a Life",
+    "author": "Naval Ravikant",
+    "source": null
+  },
+  {
+    "content": "Benjamin Franklin's excellent advice: \"If you would not be forgotten as soon as you are dead and rotten, either write things worth reading, or do things worth writing.",
+    "tags": [],
+    "topic": "Learning",
+    "author": "Benjamin Franklin",
+    "source": null
+  },
+  {
+    "content": "You can attract luck simply by sharing your work publicly.\" Economy",
+    "tags": [
+      "Sharing Economy",
+      "Sharing"
+    ],
+    "topic": "Work & Career",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Quality time requires quantity time.",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Things turn out best for the people who make the best of the way things turn out.”​— [John Wooden](",
+    "tags": [
+      "Attitude"
+    ],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "There’s a great definition I read: “Enlightenment is the space between your thoughts.” It means enlightenment isn’t something you achieve after thirty years sitting on a mountaintop. It’s something you can achieve moment to moment, and you can be enlightened to a certain percent every single day.",
+    "tags": [
+      "philosophy",
+      "Meditation",
+      "Awareness",
+      "Mindfulness"
+    ],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "One can acquire certainty only by amputating inquiry. Minsky",
+    "tags": [
+      "Marvin Minsky",
+      "doubt",
+      "uncertainty"
+    ],
+    "topic": "Practical Wisdom",
+    "author": "Marvin Minsky",
+    "source": null
+  },
+  {
+    "content": "Blaise Pascal: “All of man’s troubles arise because he cannot sit in a room quietly by himself.” If you could just sit for thirty minutes and be happy, you are successful. nothing",
+    "tags": [
+      "doing nothing",
+      "Success",
+      "Mindfulness",
+      "happiness"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "Blaise Pascal",
+    "source": null
+  },
+  {
+    "content": "Marcus Aurelius wrote, 'Regain your senses, call yourself back, and once again wake up. Now that you realise that only dreams were troubling you, view this \"reality\" as you view your dreams.",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "To be wronged or robbed is nothing unless you continue to remember it.",
+    "tags": [
+      "conflict"
+    ],
+    "topic": "Persuasion & Truth",
+    "author": "Confucius",
+    "source": null
+  },
+  {
+    "content": "Said Marcus Aurelius: True understanding is to see the events of life in this way: 'You are here for my benefit, though rumour paints you otherwise.' And everything is turned to one's advantage when he greets a situation like this: You are the very thing I was looking for. Truly whatever arises in life is the right material to bring about your growth and the growth of those around you. This, in a word, is art-and this art called 'life' is a practice suitable to both men and gods. Everything contains some special purpose and a hidden blessing; what then could be strange or arduous when all of life is here to greet you like an old and faithful friend?",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "Make the Training harder than the Competition, Schwarzkopf",
+    "tags": [
+      "Norman Schwarzkopf",
+      "Training",
+      "Practice",
+      "Peace",
+      "war"
+    ],
+    "topic": "Work & Career",
+    "author": "Norman Schwarzkopf",
+    "source": null
+  },
+  {
+    "content": "The cave you fear to enter holds the treasure you seek.",
+    "tags": [],
+    "topic": "Resilience",
+    "author": "Joseph Campbell",
+    "source": null
+  },
+  {
+    "content": "There’s a good friend of mine named Chris Davis who his grandfather, Shelby Davis, is one of the Mount Rushmore investors. He became a billionaire in the 1980s just from picking stocks. And Chris Davis and his cousins and siblings got nothing, did not get one single cent from it. And his grandfather, Shelby Davis, would tell them, “I’m not going to rob you of the opportunity of earning your own income.” kids",
+    "tags": [
+      "raising kids",
+      "wealth",
+      "children",
+      "kids"
+    ],
+    "topic": "Relationships",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "In a time of infinite leverage, good judgement is the ultimate skill.",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": "Naval Ravikant",
+    "source": null
+  },
+  {
+    "content": "More contemporary way of saying this: “Happiness is like a butterfly: if you chase it, it keeps flying away, but if you stay still, it might just land on you.",
+    "tags": [],
+    "topic": "Happiness",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Bidding for status is tricky because directly seeking Status is a low status signal. ([View Tweet]( Ravikant",
+    "tags": [
+      "Naval Ravikant"
+    ],
+    "topic": "Wealth & Value",
+    "author": "Naval Ravikant",
+    "source": null
+  },
+  {
+    "content": "Laura Pacey feels like she might be rearranging the deck chairs on the Titanic.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Laura Pacey",
+    "source": null
+  },
+  {
+    "content": "Waste no more time arguing about what a good man should n be. Be one.",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "I don't trust people who don’t love themselves and tell me ‘I love you.’ … There is an African saying which is: ‘Be careful when a naked person offers you a shirt.’",
+    "tags": [],
+    "topic": "Relationships",
+    "author": "Maya Angelou",
+    "source": null
+  },
+  {
+    "content": "If men were to live a thousand years, he would come to understand all his pursuits and dreams mean nothing in the grand scheme of things. That the fall and rise of an empire has no more significance than a tree burning in a forest, a beetle dying, a cloud forming, a soul rising. | Andrew Ruiz",
+    "tags": [
+      "@then_there_was | Andrew Ruiz"
+    ],
+    "topic": "How to Spend a Life",
+    "author": "Andrew Ruiz",
+    "source": null
+  },
+  {
+    "content": "Seneca the Younger, who’s a very controversial figure for a lot of good reasons, but he’s a hell of a quote machine. He’s like the Arnold Schwarzenegger one-liner of the Stoics. He said, “People talk of having riches when often riches have them, much like a fever.” Annaeus Seneca Hillebrand",
+    "tags": [
+      "Lucius Annaeus Seneca",
+      "Fritz Hillebrand",
+      "wealth"
+    ],
+    "topic": "Wealth & Value",
+    "author": "Seneca",
+    "source": null
+  },
+  {
+    "content": "Said Marcus Aurelius, 'It can only ruin your life only if it ruins your character. Otherwise it cannot harm youinside or out.",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "Man is the most insane species. He worships an invisible God and destroys a visible Nature. Unaware that this Nature he's destroying is this God he's worshipping.\" -",
+    "tags": [
+      "God",
+      "Nature",
+      "Pollution"
+    ],
+    "topic": "Practical Wisdom",
+    "author": "Hubert Reeves",
+    "source": null
+  },
+  {
+    "content": "How Elon Musk describes his approach to learning: “One bit of advice: it is important to view Knowledge as sort of a semantic tree — make sure you understand the fundamental Principles, i.e. the trunk and big branches, before you get into the leaves/details or there is nothing for them to hang on to.” ([View Highlight](",
+    "tags": [
+      "Tree"
+    ],
+    "topic": "Learning",
+    "author": "Elon Musk",
+    "source": null
+  },
+  {
+    "content": "The nearer a man comes to a calm mind, the closer he is to strength,",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "As long as I have a book in my hand, I don’t feel like I’m wasting time.",
+    "tags": [
+      "Reading",
+      "Heuristic",
+      "Principle",
+      "Principles"
+    ],
+    "topic": "Learning",
+    "author": "Charlie Munger",
+    "source": null
+  },
+  {
+    "content": "Marcus Aurelius wrote, 'Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth.",
+    "tags": [
+      "reality",
+      "perspective"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "all real Success is internal and has very little to do with external circumstances.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Very smart people tend to be weird since they insist on thinking everything through for themselves. Ravikant",
+    "tags": [
+      "Naval Ravikant",
+      "Thinking",
+      "Reasoning",
+      "Analyze",
+      "Analysis"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "Naval Ravikant",
+    "source": null
+  },
+  {
+    "content": "I will not follow where the path may lead, but I will go where there is no path, and I will leave a trail. Muriel Strode, from the poem Wind-Wafted Wild Flowers, 1903",
+    "tags": [
+      "discovery",
+      "creativity",
+      "career"
+    ],
+    "topic": "Work & Career",
+    "author": "Muriel Strode",
+    "source": null
+  },
+  {
+    "content": "Was ist der Mensch, wenn man darüber nachdenkt, anderes als eine fein abgestimmte, kunstvolle Maschine, die mit unendlicher Raffinesse den roten Wein von Shiraz in Urin verwandelt? - ISAK DINESEN (Karen Blixen)",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Antoine de Saint-Exupéry hit on the same idea, writing in his memoir, “Perfection is finally attained not when there is no longer anything to add, but when there is no longer anything to take away.",
+    "tags": [
+      "Minimalism",
+      "teaching"
+    ],
+    "topic": "Learning",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "The biggest lie we tell ourselves is “I dont need to write this down because I will remember it.",
+    "tags": [],
+    "topic": "Learning",
+    "author": "Kevin Kelly",
+    "source": null
+  },
+  {
+    "content": "Or as Marcus Aurelius wrote, \"The mind adapts and converts to its own purposes the obstacle to our acting. The impediment to action advances action. What stands in the way becomes the way.",
+    "tags": [],
+    "topic": "Resilience",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "It’s statistically likely there are more advanced alien civilizations out there. Hopefully, they’re good environmentalists and find us cute. Life",
+    "tags": [
+      "Extraterrestrial Life",
+      "Aliens"
+    ],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "John Maynard Keynes, one of the godfathers of economics said “When the facts change, I change my mind. What do you do, sir?”– your mind",
+    "tags": [
+      "Changing your mind"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "John Maynard Keynes",
+    "source": null
+  },
+  {
+    "content": "Unfortunately, doing the right thing usually means doing the hard thing; (Location 1859",
+    "tags": [
+      "The Hard Thing About Hard Things (highlights)"
+    ],
+    "topic": "Resilience",
+    "author": "The Hard Thing About Hard Things (highlights)",
+    "source": null
+  },
+  {
+    "content": "Camus “Mitten im Winter habe ich endlich gelernt, dass in mir ein unbesiegbarer Sommer liegt.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "People are not disturbed by things, but by the views they take of them.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Epictetus",
+    "source": null
+  },
+  {
+    "content": "These are times in which a genius would wish to live. It is not in the still calm of life, or in the repose of a pacific station, that great characters are formed. The habits of a vigorous mind are formed in contending with difficulties. Great necessities call out great virtues.” ​— Abigail Adams, Letter to John Quincy Adams dated January 19th, 1780",
+    "tags": [
+      "character",
+      "obstacles",
+      "hardship"
+    ],
+    "topic": "Resilience",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Look back over the past, with its changing empires that rose and fell, and you can foresee the future too.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "Die Eigenschaften der menschlichen Natur, die wir am meisten lieben, wachsen in einem Boden mit einer starken Mischung aus Problemen.",
+    "tags": [],
+    "topic": "Resilience",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Maturity is learning how to start when you feel like procrastinating and learning how to listen when you feel like talking.",
+    "tags": [
+      "Procrastination"
+    ],
+    "topic": "Learning",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Success in anything is just a byproduct of learning, and Learning is a byproduct of Curiosity. Ultimately, if you are curious about something, you will be successful at it, and the more curious you are about it, the more successful you will be at it. ([View Tweet](",
+    "tags": [],
+    "topic": "Learning",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "if you're thinking without writing, you only think you're thinking.",
+    "tags": [
+      "Paul Graham",
+      "Writing"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "Paul Graham",
+    "source": null
+  },
+  {
+    "content": "Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you.",
+    "tags": [
+      "Bible",
+      "Hate",
+      "Forgiveness"
+    ],
+    "topic": "Relationships",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Author John Shedd on taking risks: \"A ship is safe in a harbor, but that is not what ships are built for.",
+    "tags": [
+      "Risk"
+    ],
+    "topic": "Practical Wisdom",
+    "author": "John Shedd",
+    "source": null
+  },
+  {
+    "content": "quote of the day: \"That which hinders your task is your task\"–via",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Der größte Teil der Geschichtsschreibung ist reine Vermutung, der Rest sind Vorurteile.",
+    "tags": [],
+    "topic": "Work & Career",
+    "author": "Will Durant",
+    "source": null
+  },
+  {
+    "content": "Edmund Burke (1729-1797): „Jede politische Entscheidung ist eine Wahl zwischen dem Unangenehmen und dem Unerträglichen.",
+    "tags": [
+      "politics"
+    ],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "The world’s shortest Leadership philosophy: Always know the answer to, “What are we optimizing for?” Recruit. Recruit. Recruit. Never ask someone to do something you aren’t willing to do yourself. Be easy on the person. Be tough on the problem. Give all the credit away.",
+    "tags": [
+      "HR",
+      "delegation",
+      "Feedback"
+    ],
+    "topic": "Work & Career",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Autorität ohne Weisheit ist wie eine schwere Axt ohne Schneide, eher geeignet zu verletzen als zu polieren.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "I had, also, during many years, followed a Golden Rule, namely, that whenever a published fact, a new observation or thought came across me, which was opposed to my general results, to make a memorandum of it without fail and at once; for I had found by experience that such facts and thoughts were far more apt to escape from memory than favorable ones. (( Darwin",
+    "tags": [
+      "Charles Darwin"
+    ],
+    "topic": "How to Spend a Life",
+    "author": "Charles Darwin",
+    "source": null
+  },
+  {
+    "content": "Abraham Lincoln said that “most folks are about as happy as they make up their minds to be.” happiness is from within; it is not a matter of externals.",
+    "tags": [],
+    "topic": "Happiness",
+    "author": "Abraham Lincoln",
+    "source": null
+  },
+  {
+    "content": "Not wanting something is as good as having it. I think it was Liat. Szabo said this on Twitter. ([Time 1:41:37](",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "I think business networking is a complete waste of time. Ravikant",
+    "tags": [
+      "Naval Ravikant"
+    ],
+    "topic": "Work & Career",
+    "author": "Naval Ravikant",
+    "source": null
+  },
+  {
+    "content": "The reasonable man adapts himself to the world. The unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man.” „Der vernünftige Mensch passt sich der Welt an. Der unvernünftige besteht darauf, die Welt an sich anzupassen. Darum hängt aller Fortschritt vom unvernünftigen Menschen ab.“ George Bernard Shaw",
+    "tags": [
+      "progress"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "George Bernard Shaw",
+    "source": null
+  },
+  {
+    "content": "Love me or hate me, I’ll either be in your heart or on your mind”–William Shakespeare by on Thread Reader App (highlights)",
+    "tags": [
+      "Thread by @Waitbutwhy on Thread Reader App (highlights)"
+    ],
+    "topic": "Relationships",
+    "author": "William Shakespeare",
+    "source": null
+  },
+  {
+    "content": "There are nearly endless opportunities to improve each day and finding them largely boils down to being curious. People who are better in the end are usually more curious in the beginning.",
+    "tags": [
+      "Curiosity"
+    ],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Socrates is famous for saying \"the unexamined life is not worth living.\" Equally true, though less appreciated, is the fact that the unlived life is not worth examining. ([View Highlight](",
+    "tags": [
+      "Socrates"
+    ],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "For years, I would force myself to write at least 25 possible titles for each article. Almost without fail, the best ideas came later in the list. The lesson: Don’t stop early. Ideas that are easy to think of are obvious. The good Ideas come after the obvious ones are gone.",
+    "tags": [
+      "Ideation"
+    ],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Dale Carnegie: “A man convinced against his will is of the same opinion still” Method",
+    "tags": [
+      "Socratic Method",
+      "Persuasion",
+      "teaching",
+      "Mentorship",
+      "Kids"
+    ],
+    "topic": "Persuasion & Truth",
+    "author": "Dale Carnegie",
+    "source": null
+  },
+  {
+    "content": "The 3 meta-habits: Sleep - being well-rested improves performance on all other habits. Reading - you can learn how to improve any habit by reading. Questions - asking good questions continually provokes new insights for tweaking your habits.",
+    "tags": [],
+    "topic": "Learning",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "happiness is being satisfied with what you have. Success comes from dissatisfaction. Choose.",
+    "tags": [],
+    "topic": "Happiness",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Said Seneca: 'It's not activity that disturbs people, but false conceptions of things that drive them mad.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Seneca",
+    "source": null
+  },
+  {
+    "content": "Henry Ford once said, “If you always do what you’ve always done, you’ll always get what you’ve always got.” ([View Highlight](",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Henry Ford",
+    "source": null
+  },
+  {
+    "content": "In his 1996 book The Road Ahead, entrepreneur and philanthropist Bill Gates commented on this power of incremental progress: “People often overestimate what will happen in the next two years and underestimate what will happen in the next ten. ((",
+    "tags": [
+      "Habit"
+    ],
+    "topic": "Habits & Discipline",
+    "author": "Bill Gates",
+    "source": null
+  },
+  {
+    "content": "A tweet from said, “I don’t want to read everything. I just want to read the 100 great Books over and over again.” I think there’s a lot to that idea. It’s really more about identifying the great books for you because different books speak to different people.",
+    "tags": [
+      "Reading",
+      "learning"
+    ],
+    "topic": "Learning",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Man kann im Wasser ertrinken oder man kann es trinken.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Erika Freeman",
+    "source": null
+  },
+  {
+    "content": "Du bist unzufrieden? Du hast zwei Hände, magst eine Dritte?",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Erika Freeman",
+    "source": null
+  },
+  {
+    "content": "Reading for curiosity is better than reading for self improvement.-Shane Parrish",
+    "tags": [],
+    "topic": "Learning",
+    "author": "Shane Parrish",
+    "source": null
+  },
+  {
+    "content": "As Marie Forleo said: \"I either win or I learn.",
+    "tags": [],
+    "topic": "Learning",
+    "author": "Marie Forleo",
+    "source": null
+  },
+  {
+    "content": "I had the blues because I had no shoes, until upon the street, I met a man who had no feet.” 2016 •",
+    "tags": [],
+    "topic": "Happiness",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "A thing is not good or bad, it is thinking that made it so,' wrote Shakespeare in Hamlet",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "The best writing is Rewriting.",
+    "tags": [],
+    "topic": "Learning",
+    "author": "E. B. White",
+    "source": null
+  },
+  {
+    "content": "For 37 years I’ve practiced forteen hours a day, and now they call me a genius!",
+    "tags": [
+      "Persistance"
+    ],
+    "topic": "How to Spend a Life",
+    "author": "Pablo de Sarasate",
+    "source": null
+  },
+  {
+    "content": "Free Education is abundant, all over the internet. It’s the desire to learn that’s scarce.",
+    "tags": [
+      "learning"
+    ],
+    "topic": "Learning",
+    "author": "Naval Ravikant",
+    "source": null
+  },
+  {
+    "content": "Most of the time, the person you have to become to make Money is a high-anxiety, high-stress, hard-working, competitive person. When you have done that for twenty, thirty, forty, fifty years, and you suddenly make money, you can’t turn it off. You’ve trained yourself to be a high-anxiety person. Then, you have to learn how to be happy. Ravikant",
+    "tags": [
+      "Naval Ravikant",
+      "wealth",
+      "happiness"
+    ],
+    "topic": "How to Spend a Life",
+    "author": "Naval Ravikant",
+    "source": null
+  },
+  {
+    "content": "The Jesuit priest Anthony de Mello said one of the most important shifts a person can make is to recognise 'reality' instead of existing in a fantasy of subjective perception. He says, 'Wake up. When you're ready to exchange your illusions for reality, when you're ready to exchange your dreams for facts, that's the way you find it all. That's where life finally becomes meaningful. Life becomes beautiful.",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "When you wake up in the morning, tell yourself: the people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous and surly. They are like this because they can't tell good from evil. But I have seen the beauty of good, and the ugliness of evil, and have recognised that the wrongdoer has a nature related to my own-not of the same blood and birth, but the same mind, and possessing a share of the divine. And so none of them can hurt me. No one can implicate me in ugliness. Nor can I feel angry at my relative, or hate him. We were born to work together like feet, hands and eyes, like the two rows of teeth, upper and lower. To obstruct each other is unnatural. To feel anger at someone, to turn your back on him: these are unnatural. Marcus Aurelius",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "Holding on to anger is like grasping a hot coal with the intent of throwing it at someone else — you are the one who gets burned.",
+    "tags": [],
+    "topic": "Work & Career",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "The person who learns the most in any classroom is the teacher. Lesson: If you really want to learn a topic, then “teach” it. Write a book. Teach a class. Build a product. Start a company. The act of making something will force you to learn more deeply than reading ever will.",
+    "tags": [
+      "learning",
+      "Writing"
+    ],
+    "topic": "Learning",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Wenn wir bis auf den Grund des Vergnügens tauchen, bringen wir mehr Kies als Perlen hervor.",
+    "tags": [],
+    "topic": "Work & Career",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "We shape our buildings and then our buildings shape us.",
+    "tags": [
+      "architecture"
+    ],
+    "topic": "Practical Wisdom",
+    "author": "Winston Churchill",
+    "source": null
+  },
+  {
+    "content": "Epictetus said, 'It's not what happens to you, but how you react to it that matters.",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Epictetus",
+    "source": null
+  },
+  {
+    "content": "As puts it: “A problem well stated is a problem half solved.",
+    "tags": [
+      "problemsolving"
+    ],
+    "topic": "Resilience",
+    "author": "Charles Kettering",
+    "source": null
+  },
+  {
+    "content": "phones iPhone quote from me with help of ChatGPT",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Desire is a contract you make with yourself to be unhappy until you get what you want.",
+    "tags": [
+      "happiness"
+    ],
+    "topic": "Happiness",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Here's a famous quote attributed to Mark Twain, which embodies this mantra. \"I apologize for such a long letter - I didn't have time to write a short one.",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": "Mark Twain",
+    "source": null
+  },
+  {
+    "content": "How we spend our days is, of course, how we spend our lives. ([View Highlight](",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Try to be curious, not furious. Ferriss Show",
+    "tags": [
+      "Tim Ferriss Show",
+      "discussions",
+      "Curiosity"
+    ],
+    "topic": "Learning",
+    "author": "Tim Ferriss",
+    "source": null
+  },
+  {
+    "content": "Two strategies to grow as a startup: take from the existing addressable market, or expand the addressable market. When you do the latter, the former comes along for free. (View Highlight",
+    "tags": [
+      "exponential growth",
+      "High Growth Handbook (highlights)",
+      "Growth",
+      "Startups"
+    ],
+    "topic": "Learning",
+    "author": "High Growth Handbook (highlights)",
+    "source": null
+  },
+  {
+    "content": "As Marcus Aurelius put it in his journal, 'The first rule is to keep an untroubled spirit. The second is to look things in the face and know them for what they are.",
+    "tags": [],
+    "topic": "Resilience",
+    "author": "Marcus Aurelius",
+    "source": null
+  },
+  {
+    "content": "Build before you have to. - Build Knowledge before you have to. - Build strength before you have to. - Build an emergency fund before you have to. Let internal pressure drive you today, so you can handle external pressure tomorrow.",
+    "tags": [
+      "foresight"
+    ],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "A country is considered the more civilised the more the wisdom and efficiency of its laws hinder a weak man from becoming too weak and a powerful one too powerful.” ― Primo Levi System",
+    "tags": [
+      "Legal System",
+      "civilization",
+      "Rules",
+      "Laws"
+    ],
+    "topic": "Learning",
+    "author": "Primo Levi",
+    "source": null
+  },
+  {
+    "content": "How you spend every day is how you spend your life. ([View Highlight](",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "I reserve the right to change my mind about anything and everything at any time.\" Jones your mind",
+    "tags": [
+      "Deacon Jones",
+      "Changing your mind"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "Deacon Jones",
+    "source": null
+  },
+  {
+    "content": "I reserve the right to change my mind about anything and everything at any time.",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": "Deacon Jones",
+    "source": null
+  },
+  {
+    "content": "Kind of like Mark Twain's quote: “I've had a lot of worries in my life, most of which never happened.",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": "Mark Twain",
+    "source": null
+  },
+  {
+    "content": "What you want in your life, he says, is to build a web of deserved trust among reliable people. “And so if your proposed marriage contract has 47 pages, my suggestion is you not enter...",
+    "tags": [
+      "marriage"
+    ],
+    "topic": "Relationships",
+    "author": "Charlie Munger",
+    "source": null
+  },
+  {
+    "content": "Three rules for a career: 1) Don't sell anything you wouldn't buy yourself; 2) Don't work for anyone you don't respect and admire; and 3) Work only with people you enjoy.",
+    "tags": [],
+    "topic": "Work & Career",
+    "author": "Charlie Munger",
+    "source": null
+  },
+  {
+    "content": "Pablo Picasso once said, “Computers are useless for they can only give answers.” ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Pablo Picasso",
+    "source": null
+  },
+  {
+    "content": "paraphrasing Albert Einstein, put it like this: “Everything should be made as simple as it can be, but not simpler! (( quotes",
+    "tags": [],
+    "topic": "Work & Career",
+    "author": null,
+    "source": null
+  },
+  {
+    "content": "Tim Ferriss Show : listened to Interview with Rabbi Lord Jonathan Sacks: two quotes stuck out:",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Tim Ferriss",
+    "source": null
+  },
+  {
+    "content": "Tim Ferriss Show [ with Rabbi Lord Jonathan Sacks. Two quotes stuck out:",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Tim Ferriss",
+    "source": null
+  },
+  {
+    "content": "Highlights first synced by September 1st, 2020",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "Instapaper (highlights)"
+  },
+  {
+    "content": "Never feel self-pity, the most destructive emotion there is. How awful to be caught up in the terrible squirrel cage of self. MILLICENT FENWICK ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "The Just For Today–Exercise:",
+    "tags": [
+      "Joy",
+      "Friendliness",
+      "compliment",
+      "Exercise"
+    ],
+    "topic": "Relationships",
+    "author": "Just For Today–Exercise",
+    "source": "Dale Carnegie- How to stop worrying and start living"
+  },
+  {
+    "content": "I have one share in corporate Earth, and I am nervous about the management. E. B. WHITE ((",
+    "tags": [],
+    "topic": "Work & Career",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "What soap is to the body, laughter is to the soul. YIDDISH PROVERB ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Ralph Waldo Emerson: Do not go where the path may lead, go instead where there is no path and leave a trail. ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "When suffering knocks at your door and you say there is no seat for him, he tells you not to worry because he has brought his own stool. CHINUA ACHEBE ((",
+    "tags": [],
+    "topic": "Happiness",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "November 6th, 2023 at 12:00",
+    "tags": [
+      "be useful book"
+    ],
+    "topic": "Learning",
+    "author": "Arnold Schwarzenegger",
+    "source": "November 6th, 2023"
+  },
+  {
+    "content": "New highlights added to December 23rd, 2020 at 3:53 PM",
+    "tags": [
+      "Inbox"
+    ],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "28 Ways to Find the Stillness You Need to Thrive (highlights)"
+  },
+  {
+    "content": "July 18th, 2024 at 08:47",
+    "tags": [
+      "Tim O’Reilly"
+    ],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "July 18th, 2024"
+  },
+  {
+    "content": "Highlights first synced by May 20th, 2022",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "103 Bits of Advice I Wish I Had Known (highlights)"
+  },
+  {
+    "content": "Trying to predict the future is like trying to drive down a country road at night with no lights while looking out the back window. PETER DRUCKER ((",
+    "tags": [
+      "Peter Drucker"
+    ],
+    "topic": "Practical Wisdom",
+    "author": "Peter Drucker",
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Be a Columbus to whole new continents and worlds within you, opening new channels, not of trade, but of thought. ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "We are all sculptors and painters, and our material is our own flesh and bones. ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Every person’s work, whether it be literature or music or pictures or architecture or anything else, is always a portrait of that person. SAMUEL BUTLER ((",
+    "tags": [
+      "art"
+    ],
+    "topic": "Work & Career",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "For happiness one needs security, but joy can spring like a flower even from the cliffs of despair. ANNE MORROW LINDBERGH ((",
+    "tags": [],
+    "topic": "Happiness",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "December 31st, 2024 at 10:20",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Paulo Coelho",
+    "source": "December 31st, 2024"
+  },
+  {
+    "content": "He looked at me as if I were a side dish he hadn’t ordered. RING LARDNER ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "The Promised Land always lies on the other side of a Wilderness. HAVELOCK ELLIS ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "No snowflake in an avalanche ever feels responsible. STANISLAW LEC ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Albert Camus almost seemed to leap off the pages: One recognizes one’s course by discovering the paths that stray from it. ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Adversity draws men together and produces beauty and harmony in life’s relationships, just as the cold of winter produces ice flowers on the window panes, which vanish with the warmth. SØREN KIERKEGAARD ((",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "A man who uses a great many words to express his meaning is like a bad marksman who, instead of aiming a single stone at an object, takes up a handful and throws at it in hopes he may hit. SAMUEL JOHNSON ((",
+    "tags": [
+      "teaching"
+    ],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "There are books in which the footnotes or comments scrawled by some reader’s hand in the margin are more interesting than the text. The world is one of these books. GEORGE SANTAYANA ((",
+    "tags": [],
+    "topic": "Learning",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "🧠 Input & Learning, reading, hearing:",
+    "tags": [
+      "Abraham Lincoln",
+      "Framing"
+    ],
+    "topic": "Learning",
+    "author": "Abraham Lincoln",
+    "source": "November 18th, 2020"
+  },
+  {
+    "content": "Highlights first synced by February 8th, 2022",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "Warren Buffett: “Really Successful People Say No to Almost Everything” (highlights)",
+    "source": "Warren Buffett: “Really Successful People Say No to Almost Everything” (highlights)"
+  },
+  {
+    "content": "According to comic genius Victor Borge, there are also important interpersonal benefits: Laughter is the shortest distance between two people. ((",
+    "tags": [],
+    "topic": "Learning",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Don’t judge each day by the harvest you reap, but by the seeds you plant. ROBERT LOUIS STEVENSON ((",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Laughter is a tranquilizer with no side effects. ARNOLD H. GLASGOW ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "New highlights added to June 28th, 2021 at 11:39 AM",
+    "tags": [
+      "Inbox"
+    ],
+    "topic": "Practical Wisdom",
+    "author": "Robert Brault",
+    "source": "The ONE Thing (highlights)"
+  },
+  {
+    "content": "If you board the wrong train, it is no use running along the corridor in the other direction. DIETRICH BONHOEFFER ((",
+    "tags": [],
+    "topic": "Wealth & Value",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "September 19th, 2022 at 10:58",
+    "tags": [
+      "Perfectionism"
+    ],
+    "topic": "Habits & Discipline",
+    "author": null,
+    "source": "September 19th, 2022"
+  },
+  {
+    "content": "The human mind treats a new idea the same way the body treats a strange protein; it rejects it. PETER B. MEDAWAR ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "A flaw in the human character is that everybody wants to build and nobody wants to do maintenance. KURT VONNEGUT, JR. ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Growth itself contains the germ of happiness. PEARL S. BUCK ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Feeling gratitude and not expressing it is like wrapping a present and not giving it. WILLIAM ARTHUR WARD ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "We are all serving a life-sentence in the dungeon of self. CYRIL CONNOLLY ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "If thou hast Knowledge, let others light their Candle at thine. THOMAS FULLER, M.D. ((",
+    "tags": [],
+    "topic": "Learning",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "We must embrace pain and burn it as fuel for our journey. KENJI MIYAZAWA ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Holding on to anger is like grasping a hot coal with the intent of throwing it at someone else; you are the one who gets burned. SIDDHARTHA GAUTAMA BUDDHA ((",
+    "tags": [],
+    "topic": "Work & Career",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "A man is like a fraction whose numerator is what he is and whose denominator is what he thinks of himself. The larger the denominator, the smaller the fraction. ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "A mind, like a home, is furnished by its owner, ... LOUIS L’AMOUR ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "To keep a lamp burning we have to keep putting oil in it. MOTHER TERESA ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Such as are your habitual thoughts, such also will be the character of your mind; for the soul is dyed by the color of the thoughts. MARCUS AURELIUS ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "I don’t want to get to the end of my life and find that I have lived just the length of it. I want to have lived the width of it as well. DIANE ACKERMAN ((",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Franz Kafka asked a provocative rhetorical—and metaphorical—question: “If the book we are reading does not wake us, as with a fist hammering on our skull, why then do we read it?” And then he answered the question this way: A book should serve as an ice-axe to break the frozen sea within us. ((",
+    "tags": [
+      "books"
+    ],
+    "topic": "Learning",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "The world’s battlefields have been in the heart chiefly; more heroism has been displayed in the household and the closet, than on the most memorable battlefields in history. HENRY WARD BEECHER ((",
+    "tags": [],
+    "topic": "Relationships",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "In matters of principle, stand like a rock; in matters of taste, swim with the current. THOMAS JEFFERSON ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Remember, you are just an extra in everyone else’s play. FRANKLIN DELANO ROOSEVELT ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "The self is merely the lens through which we see others and the world. ANAÏS NIN ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Never seem wiser, nor more learned, than the people you are with. Wear your learning like your watch, in a private pocket; do not pull it out and strike it merely to show you have one. LORD CHESTERFIELD (Philip Dormer Stanhope) ((",
+    "tags": [],
+    "topic": "Learning",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Words are, of course, the most powerful drug used by mankind. ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Something Bias Respectful Interpretation (MRI) Razor",
+    "tags": [
+      "Deacon Jones",
+      "Changing your mind",
+      "Say Something Bias",
+      "Most Respectful Interpretation (MRI)",
+      "Hanlon’s Razor"
+    ],
+    "topic": "Self-Knowledge",
+    "author": "Say Something Bias",
+    "source": "A: Don't let your opinions lock yourself into a mental prison"
+  },
+  {
+    "content": "When a person is down in the world, an ounce of help is better than a pound of preaching. EDWARD BULWER-LYTTON ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "It’s a good thing to turn your mind upside down now and then, like an hour-glass, to let the particles run the other way. CHRISTOPHER MORLEY ((",
+    "tags": [],
+    "topic": "Self-Knowledge",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "We should take care not to make the intellect our god; it has, of course, powerful muscles, but no personality. ALBERT EINSTEIN ((",
+    "tags": [
+      "Albert Einstein"
+    ],
+    "topic": "Practical Wisdom",
+    "author": "Albert Einstein",
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Constant kindness can accomplish much. As the sun makes ice melt, kindness causes misunderstanding, mistrust, and hostility to evaporate. ALBERT SCHWEITZER ((",
+    "tags": [],
+    "topic": "Relationships",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "Writing Principles to use with ChatGPT and other AI tools. Prompts",
+    "tags": [
+      "AI Prompts"
+    ],
+    "topic": "Learning",
+    "author": null,
+    "source": "March 23rd, 2023"
+  },
+  {
+    "content": "Criticism may not be agreeable, but it is necessary. It fulfills the same function as pain in the human body. It calls attention to an unhealthy state of things. WINSTON CHURCHILL ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "We must be willing to get rid of the life we’ve planned, so as to have the life that is waiting for us. The old skin has to be shed before the new one can come. JOSEPH CAMPBELL ((",
+    "tags": [],
+    "topic": "How to Spend a Life",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
+  },
+  {
+    "content": "May 4th, 2024 at 12:51",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": "George Bernard Shaw",
+    "source": "May 4th, 2024"
+  },
+  {
+    "content": "We can’t reach old age by another man’s road. MARK TWAIN ((",
+    "tags": [],
+    "topic": "Practical Wisdom",
+    "author": null,
+    "source": "I Never Metaphor I Didn't Like (highlights)"
   }
 ];
